@@ -324,6 +324,7 @@ A collection of awesome browser-side [JavaScript](https://developer.mozilla.org/
 
 ## Data Visualization
 *Data visualization tools for the web.*
+* [archscript-diagram](https://github.com/schlummer13/archscript-diagram) - Interactive software architecture diagrams from code, with React, Vue and Svelte bindings.
 
 * [d3](https://github.com/d3/d3) - A JavaScript visualization library for HTML and SVG.
 * [metrics-graphics](https://github.com/mozilla/metrics-graphics) - A library optimized for concise, principled data graphics and layouts.
