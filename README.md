@@ -1005,6 +1005,7 @@ There're also some great commercial libraries, like [amchart](https://www.amchar
 * [move.js](https://github.com/visionmedia/move.js) - CSS3 backed JavaScript animation framework.
 * [animatable](https://github.com/LeaVerou/animatable) - One property, two values, endless possibilities.
 * [shuffle-images](https://github.com/peachananr/shuffle-images) - The Simplest Way to shuffle through images in a Creative Way.
+* [exodeui-vanilla](https://github.com/exodeUI/exodeui) - Vanilla JS runtime for the ExodeUI physics-driven animation engine, 220+ interactive cursor-tracking mascots, and state-driven animated icons.
 * [smoothState.js](https://github.com/miguel-perez/smoothState.js) - Unobtrusive page transitions with jQuery.
 * [Anime.js](https://animejs.com/) - A JavaScript animation engine.
 * [Mo.js](https://mojs.github.io/) - Motion graphics toolbelt for the web.
