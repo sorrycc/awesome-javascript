@@ -47,7 +47,7 @@ jobs:
     - id: upload-artifact
       name: Upload artifact
       uses: actions/upload-artifact@v4
-      if: ${{ failure() }}
+      if: ${{ steps.validate.outcome == 'failure' }}
       with:
         if-no-files-found: warn
         name: ab-results
@@ -55,3 +55,15 @@ jobs:
           ab-results-README.md.json
           ab-results-README.md-filtered.json
           ab-results-README.md-markdown-table.json
+
+  markdownlint:
+    name: Markdown lint
+    runs-on: ubuntu-24.04
+    permissions: {}
+    steps:
+      - name: Fetch public revision
+        run: |
+          git init --quiet
+          git fetch --no-tags --depth=1 "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git" "${GITHUB_SHA}"
+          git checkout --quiet --detach FETCH_HEAD
+      - run: npx --yes markdownlint-cli2@0.24.0 --config .github/.markdownlint-cli2.jsonc
