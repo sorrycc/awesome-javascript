@@ -1,7 +1,7 @@
 name: Submission checklist
 
 on:
-  pull_request_target:
+  pull_request:
     branches: [master]
     types: [opened, reopened, ready_for_review, converted_to_draft, edited, synchronize, labeled, unlabeled]
   schedule:
@@ -17,8 +17,10 @@ jobs:
       cancel-in-progress: false
     steps:
       - name: Fetch public base revision
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.sha }}
         run: |
           git init --quiet
-          git fetch --no-tags --depth=1 "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git" "${GITHUB_SHA}"
+          git fetch --no-tags --depth=1 "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git" "${BASE_SHA}"
           git checkout --quiet --detach FETCH_HEAD
       - run: node .github/submissions.mjs
