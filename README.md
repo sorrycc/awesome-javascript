@@ -985,6 +985,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 
 * [lena.js](https://github.com/davidsonfellipe/lena.js) - Library for image processing.
 * [pica](https://github.com/nodeca/pica) - Resize image in browser with high quality and high speed.
+* [ImageScript](https://github.com/imagescript/ImageScript) - Image processing in pure TypeScript, from PNG to AVIF and JPEG XL.
 
 ### Video/Audio
 
