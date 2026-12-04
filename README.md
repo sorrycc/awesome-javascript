@@ -1038,6 +1038,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [barbajs](https://github.com/barbajs/barba) - Create badass, fluid and smooth transitions between your website's pages.
 * [typicaljs](https://github.com/camwiegert/typical) - Animated typing in ~400 bytes of JavaScript.
 * [AutoAnimate](https://github.com/formkit/auto-animate) - A zero-config, drop-in animation utility that adds smooth transitions to your web app. You can use it with React, Vue, or any other JavaScript application.
+* [Animation Handbook](https://github.com/matinmonshizadeh/animation-handbook) - 176 web animation techniques, each a live demo with plain settings and a ready-made prompt for your AI assistant. No dependencies, no build step.
 
 ## Misc
 
