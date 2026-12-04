@@ -561,6 +561,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [TinyColor](https://github.com/bgrins/TinyColor) - Fast, small color manipulation and conversion for JavaScript
 * [Vibrant.js](https://github.com/jariz/vibrant.js) **📦 Archived** - Extract prominent colors from an image. JS port of Android's Palette.
 * [color-space](https://github.com/colorjs/color-space) - Open collection of color spaces
+* [colordx](https://github.com/dkryaklin/colordx) - Immutable color conversion and manipulation with CSS Color 4 support (OKLCH, OKLab, Display-P3).
 
 ### i18n And l10n
 
