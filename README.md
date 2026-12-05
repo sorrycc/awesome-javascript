@@ -890,7 +890,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 ### Tooltips
 
 * [tipsy](https://github.com/jaz303/tipsy) - Facebook-style tooltips plugin for jQuery.
-* [opentip](https://github.com/enyo/opentip) - An open source javascript tooltip based on the protoype framework.
+* [opentip](https://github.com/enyo/opentip) - An open source javascript tooltip based on the prototype framework.
 * [qTip2](https://github.com/qTip2/qTip2) **📦 Archived** - Pretty powerful tooltips.
 * [tooltipster](https://github.com/calebjacob/tooltipster) - A jQuery tooltip plugin.
 * [simptip](https://github.com/arashmanteghi/simptip) - A simple CSS tooltip made with Sass.
