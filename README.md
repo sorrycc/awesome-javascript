@@ -118,6 +118,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [volo](https://github.com/volojs/volo) - Create front end projects from templates, add dependencies, and automate the resulting projects
 * [Duo](https://github.com/duojs/duo) **📦 Archived** - A next-generation package manager for the front-end
 * [yarn](https://github.com/yarnpkg/berry) - Active development trunk for Yarn
+* [jsDelivr CDN Package Stats MCP](https://github.com/theluckystrike/jsdelivr-cdn-package-stats-mcp) - MCP server for querying jsDelivr npm package versions, file lists, and traffic stats with no API key.
 * [pnpm](https://github.com/pnpm/pnpm) - Fast, disk space efficient package manager
 * [bun](https://github.com/oven-sh/bun) - Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
 
