@@ -232,6 +232,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [husky](https://github.com/typicode/husky) - Git hooks made easy.
 * [Rev-dep](https://github.com/jayu/rev-dep) - Dependency analysis and optimization toolkit for modern JavaScript and TypeScript codebases. Enforce dependency graph hygiene and remove unused code with a very fast CLI.
 * [fallow](https://github.com/fallow-rs/fallow) - Codebase intelligence for TypeScript and JavaScript. Health, complexity hotspots, duplication, architecture boundaries, circular dependencies, design-system drift, and unused code, from one graph. CLI, GitHub Action, LSP, MCP, and VS Code. Rust, MIT licensed.
+* [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 20.45M+ structured CSV datasets across 121 families via REST API and MCP.
 
 ### Benchmark
 
