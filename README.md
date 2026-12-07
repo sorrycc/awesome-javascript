@@ -404,6 +404,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [d3-3d](https://github.com/Niekes/d3-3d) - 3D charts and shapes for D3.js. Projects 3D data to plain SVG or canvas, no WebGL needed. TypeScript.
 * [amCharts](https://github.com/amcharts/amcharts5) **💰 Paid** - The newest, fastest, and most advanced amCharts charting library for JavaScript and TypeScript apps.
 * [Plotly.js](https://github.com/plotly/plotly.js) - Open-source JavaScript charting library behind Plotly and Dash.
+* [Syncfusion Charts](https://www.syncfusion.com/javascript-ui-controls/js-charts) - Charts with zooming and panning, tooltips, crosshair, trendlines, technical indicators and export to image and PDF.
 
 ### Timeline
 
