@@ -965,6 +965,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [fluidity](https://github.com/mrmrs/fluidity) - The worlds smallest fully-responsive css framework.
 * [DataFormsJS](https://github.com/dataformsjs/dataformsjs) - A minimal JavaScript Framework, standalone React and Web Components, and JSX Compiler for rapid development of high quality websites and single page applications.
 * [EHTML](https://github.com/Guseyn/EHTML) - Extended HTML.
+* [Revo UI](https://github.com/revolist/revo-ui) - Highly customizable UI components for reports and dashboards, including date and time pickers, interactive charts, multi-select controls, scheduling controls, and dialogs.
 
 ### Boilerplates
 
