@@ -957,6 +957,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [Isotope](https://github.com/metafizzy/isotope) **💰 Paid** - Filter & sort magical layouts.
 * [flexboxgrid](https://github.com/kristoferjoseph/flexboxgrid) - Grid based on CSS3 flexbox.
 * [Frappe Datatable](https://github.com/frappe/datatable) - The Missing Javascript Datatable for the Web.
+* [Syncfusion Data Grid](https://www.syncfusion.com/javascript-ui-controls/js-data-grid) - Data Grid with virtualization, filtering, grouping, editing and Excel/PDF export.
 
 ### UI Frameworks
 
