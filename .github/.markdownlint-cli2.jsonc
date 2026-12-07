@@ -1,0 +1,21 @@
+{
+  "globs": ["README.md", ".github/*.md"],
+  "config": {
+    "default": false,
+    "MD001": true,
+    "MD003": { "style": "atx" },
+    "MD009": true,
+    "MD010": true,
+    "MD012": true,
+    "MD018": true,
+    "MD019": true,
+    "MD022": true,
+    "MD023": true,
+    "MD024": { "siblings_only": true },
+    "MD025": true,
+    "MD032": true,
+    "MD042": true,
+    "MD047": true,
+    "MD051": true
+  }
+}
