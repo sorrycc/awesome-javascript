@@ -656,6 +656,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [lunr](https://github.com/olivernn/lunr.js) - A bit like Solr, but much smaller and not as bright
 * [flexsearch](https://github.com/nextapps-de/flexsearch) - Next-generation full-text search library for Browser and Node.js.
 * [Elasticlunr](https://github.com/weixsong/elasticlunr.js) - Based on lunr.js, but more flexible and customized.
+* [Kiara TS](https://github.com/kapoorlabs/kiara-ts) - Browser-first library that searches in-memory data by any field combination.
 
 ### ORM
 
