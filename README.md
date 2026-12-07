@@ -727,6 +727,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [popline](https://github.com/kenshin54/popline) - An HTML5 Rich-Text-Editor Toolbar.
 * [Summernote](https://github.com/summernote/summernote) - Super Simple WYSIWYG Editor.
 * [Everright-formEditor](https://github.com/Liberty-liu/Everright-formEditor) - Powerful lowcode|vue form editor,generator,designer,builder library. It provides an easy way to create custom forms.
+* [markdown-text-editor](https://github.com/nezanuha/markdown-text-editor) - An embeddable Markdown editor that enhances a standard textarea instead of replacing it, so native form submission, validation and required fields keep working. Hybrid WYSIWYG mode, live preview, find and replace, draft recovery and merge tags.
 
 ### Code Highlighting
 
