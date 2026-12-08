@@ -1004,6 +1004,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [ffmpeg.js](https://github.com/Kagami/ffmpeg.js) - Port of FFmpeg with Emscripten.
 * [flv.js](https://github.com/bilibili/flv.js) - HTML5 FLV Player.
 * [hls.js](https://github.com/video-dev/hls.js) - A JavaScript library that plays HLS in browsers with support for MSE.
+* [HyperFrames](https://github.com/heygen-com/hyperframes) - Open-source framework and CLI that renders HTML, CSS and JavaScript animations (GSAP, Lottie, Three.js) to MP4, with skills for AI coding agents.
 
 ### Typography
 
