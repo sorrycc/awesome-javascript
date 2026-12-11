@@ -598,6 +598,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [minilog](https://github.com/mixu/minilog) - Lightweight client & server-side logging with Stream-API backends
 * [storyboard](https://github.com/guigrpa/storyboard) - End-to-end, hierarchical, real-time, colorful logs and stories
 * [LogTape](https://github.com/dahlia/logtape) - Unobtrusive logging library with zero dependencies for Deno, Node.js, Bun, browsers, and edge functions
+* [redact-log](https://github.com/Kopachelli/redact-log) - Recursively redacts secrets (tokens, passwords, keys) from arbitrary objects before they hit log output — cycle-safe, resource-bounded, zero dependencies.
 
 ### RegExp
 
