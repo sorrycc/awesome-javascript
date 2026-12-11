@@ -588,6 +588,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [xss-filters](https://github.com/YahooArchive/xss-filters) **📦 Archived** - Secure XSS Filters.
 * [sanitize-html](https://github.com/apostrophecms/sanitize-html) **📦 Archived** - Clean up user-submitted HTML, preserving whitelisted elements and whitelisted attributes on a per-element basis. Built on htmlparser2 for speed and tolerance
 * [pompelmi](https://github.com/pompelmi/pompelmi) - ClamAV antivirus scanning for Node.js — scan file uploads with a single  function call. Zero dependencies. Typed Symbol verdicts. Local or Docker/clamd.
+* [bounded-json](https://github.com/Kopachelli/bounded-json) - JSON.parse with resource budgets for untrusted input: depth, node-count, string-length and number-digit caps, prototype-pollution safe. Zero dependencies.
 
 ### Log
 
