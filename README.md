@@ -1080,6 +1080,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [braziljs/js-the-right-way](https://github.com/jstherightway/js-the-right-way) - An easy-to-read, quick reference for JS best practices, accepted coding standards, and links around the Web.
 * [Roadmap.sh JavaScript Roadmap](https://roadmap.sh/javascript) - Step by step guide to learn JavaScript in 2026.
 * [JavaScript Info](https://github.com/javascript-tutorial/en.javascript.info) - Modern JavaScript Tutorial.
+* [xtraszone JavaScript Weekend Course](https://xtraszone.com) **💰 Paid** - A weekend-format JavaScript course for experienced and backend developers.
 
 ### Other Awesome Lists
 
