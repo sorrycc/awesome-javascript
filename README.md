@@ -550,6 +550,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [Dexie.js](https://github.com/dexie/Dexie.js) - A Minimalistic Wrapper for IndexedDB
 * [Stokado](https://github.com/KID-joker/stokado) - Feature-rich proxy wrapper for browser storage with serialization, reactivity, expiration, and one-time values. Works with localStorage, sessionStorage, and async storages like localForage.
 * [PostgreSQL Browser](https://github.com/datawan-labs/pg) - In Browser PostgreSQL Playground, no server, just client and pglite (postgresql wasm)
+* [KuaiStore](https://github.com/GallantTarry/kuaistore) - Zero-dependency universal browser KV and binary storage library (IndexedDB, localStorage, namespaces, TTL, snapshots).
 
 ### Color
 
@@ -1004,6 +1005,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [ffmpeg.js](https://github.com/Kagami/ffmpeg.js) - Port of FFmpeg with Emscripten.
 * [flv.js](https://github.com/bilibili/flv.js) - HTML5 FLV Player.
 * [hls.js](https://github.com/video-dev/hls.js) - A JavaScript library that plays HLS in browsers with support for MSE.
+* [TuKuai-UI](https://github.com/GallantTarry/tukuai-ui) - Zero-dependency glassmorphism audio and video Web Components with 5 built-in themes.
 
 ### Typography
 
