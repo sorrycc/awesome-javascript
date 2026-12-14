@@ -965,6 +965,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [fluidity](https://github.com/mrmrs/fluidity) - The worlds smallest fully-responsive css framework.
 * [DataFormsJS](https://github.com/dataformsjs/dataformsjs) - A minimal JavaScript Framework, standalone React and Web Components, and JSX Compiler for rapid development of high quality websites and single page applications.
 * [EHTML](https://github.com/Guseyn/EHTML) - Extended HTML.
+* * [Preline UI](https://github.com/htmlstreamofficial/preline) **💰 Paid** - Tailwind CSS UI components with headless JavaScript plugins for dropdowns, modals, tabs, selects and datepickers.
 
 ### Boilerplates
 
