@@ -468,6 +468,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [fxts](https://github.com/marpple/FxTS) - A functional programming library for TypeScript/JavaScript
 * [wild-wild-path](https://github.com/ehmicky/wild-wild-path) - Object property paths with wildcards and regexps
 * [sweet-monads](https://github.com/JSMonk/sweet-monads) - The library which provides useful monads, interfaces, and lazy iterators.
+* [Effect](https://github.com/Effect-TS/effect) - A powerful TypeScript library designed to help developers easily create complex, synchronous, and asynchronous programs.
 
 ### Reactive Programming
 
