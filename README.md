@@ -487,6 +487,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [buckets](https://github.com/mauriciosantos/Buckets-JS) - A complete, fully tested and documented data structure library written in pure JavaScript.
 * [hashmap](https://github.com/flesler/hashmap) - HashMap JavaScript class for Node.js and the browser. The keys can be anything and won't be stringified
 * [ngraph.graph](https://github.com/anvaka/ngraph.graph) - Graph data structure in JavaScript
+* [data-structure-typed](https://github.com/zrwusa/data-structure-typed) - Production-ready TypeScript data structures (TreeMap, TreeSet, PriorityQueue, Deque) for real-world applications.
 
 ### Date
 
