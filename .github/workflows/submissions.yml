@@ -5,7 +5,7 @@ on:
     branches: [master]
     types: [opened, reopened, ready_for_review, converted_to_draft, edited, synchronize, labeled, unlabeled]
   schedule:
-    - cron: '23 * * * *'
+    - cron: '0 8 * * *'
 
 permissions: {}
 

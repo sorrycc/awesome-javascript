@@ -1,4 +1,5 @@
-import { readFile } from 'node:fs/promises'
+import { appendFile, readFile } from 'node:fs/promises'
+import { setTimeout as sleep } from 'node:timers/promises'
 
 const day = 86_400_000
 const minimumStars = 100
@@ -76,7 +77,33 @@ function unmatchedEntries({ added, removed }) {
   return { additions, removals: remaining.length }
 }
 
-async function github(path) {
+class RateLimitError extends Error {}
+
+async function githubErrorMessage(response) {
+  const text = await response.text().catch(() => '')
+  let message
+  try {
+    message = JSON.parse(text)?.message
+  } catch {
+    message = text
+  }
+  return typeof message === 'string' ? message.slice(0, 500).replace(/\s+/g, ' ') : ''
+}
+
+function rateLimitDelay({ status, headers }, message) {
+  const exhausted = headers.get('x-ratelimit-remaining') === '0'
+  const retryAfter = headers.get('retry-after')
+  const limited = exhausted || retryAfter || /rate limit/i.test(message)
+  if (status !== 429 && !(status === 403 && limited)) return null
+
+  const wait = Number(retryAfter) * 1000
+  if (!exhausted) return wait || 60_000
+  const reset = Number(headers.get('x-ratelimit-reset')) * 1000
+  if (!reset) return Infinity
+  return Math.max(1000, wait, reset - Date.now() + 1000)
+}
+
+async function github(path, retry = true) {
   const url = new URL(path, 'https://api.github.com')
   if (url.origin !== 'https://api.github.com') throw new Error('Unexpected GitHub API origin')
   const response = await fetch(url, {
@@ -84,7 +111,26 @@ async function github(path) {
     headers: { Accept: 'application/vnd.github+json' },
     signal: AbortSignal.timeout(20_000),
   })
-  if (!response.ok) throw new Error(`GitHub API returned HTTP ${response.status}.`)
+
+  if (!response.ok) {
+    const names = ['x-github-request-id', 'x-ratelimit-resource', 'x-ratelimit-limit',
+      'x-ratelimit-used', 'x-ratelimit-remaining', 'x-ratelimit-reset', 'retry-after', 'content-type']
+    const headers = Object.fromEntries(names.filter(name => response.headers.has(name))
+      .map(name => [name, response.headers.get(name)]))
+    console.log(`GET ${url.pathname} HTTP ${response.status} ${JSON.stringify(headers)}`)
+
+    const message = await githubErrorMessage(response)
+    const detail = `GitHub API returned HTTP ${response.status} for ${url.pathname}. ${message}`.trim()
+    const delay = rateLimitDelay(response, message)
+    if (retry && delay !== null && delay <= 60_000) {
+      console.error(JSON.stringify(detail))
+      console.log(`GitHub API rate limit reached. Retrying in ${Math.ceil(delay / 1000)} seconds.`)
+      await sleep(delay)
+      return github(path, false)
+    }
+    if (delay !== null) throw new RateLimitError(detail)
+    throw new Error(detail)
+  }
 
   const links = Object.fromEntries(
     [...(response.headers.get('link') ?? '').matchAll(/<([^>]+)>; rel="([^"]+)"/g)]
@@ -93,14 +139,14 @@ async function github(path) {
   return { data: await response.json(), links }
 }
 
-async function list(path) {
+async function list(path, pageItems = data => data) {
   const items = []
   const visited = new Set()
   while (path) {
     if (visited.has(path)) throw new Error('GitHub API returned a repeated pagination link.')
     visited.add(path)
     const { data, links } = await github(path)
-    items.push(...data)
+    items.push(...pageItems(data))
     path = links.next
   }
   return items
@@ -186,28 +232,79 @@ async function gracePeriodExpired(repo, number) {
   return start > 0 && Date.now() - start >= gracePeriod
 }
 
-async function reportPull(repo, number, checklist, scheduled) {
+async function checkPull(repo, number, checklist, scheduled) {
   const path = `${repo}/pulls/${number}`
+  if (scheduled && !(await gracePeriodExpired(repo, number))) return
+
   const { data: pull } = await github(path)
   if (pull.state !== 'open') return
+  if (scheduled && (pull.base.ref !== 'master' || !hasLabel(pull, incompleteLabel))) return
   if (pull.draft || hasLabel(pull, exemptLabel)) {
     console.log(`PR #${number}: Checklist skipped for a draft or exempt PR.`)
     return
   }
 
-  const result = await check(pull, checklist, path)
+  return check(pull, checklist, path)
+}
+
+function reportPull(number, result) {
   if (result.review) {
     console.log(`::warning::PR #${number} needs a maintainer's review. ${result.review}`)
   } else if (result.incomplete) {
     console.log(`::warning::PR #${number} has an incomplete submission checklist.`)
     for (const problem of result.incomplete) console.log(`::warning::PR #${number}: ${problem}`)
-    if (!scheduled) process.exitCode = 1
-    if (scheduled && hasLabel(pull, incompleteLabel) && await gracePeriodExpired(repo, number)) {
-      console.log(`::warning::PR #${number} is still incomplete after seven days and can be closed by a maintainer.`)
-    }
+    process.exitCode = 1
   } else {
     console.log(`PR #${number}: Checklist clear.`)
   }
+}
+
+function incompletePulls() {
+  const query = `repo:${process.env.GITHUB_REPOSITORY} is:pr is:open base:master label:"${incompleteLabel}"`
+  return list(`/search/issues?q=${encodeURIComponent(query)}&per_page=100`, page => {
+    if (page.incomplete_results || page.total_count > 1000) {
+      throw new Error('GitHub returned an incomplete search for labeled pull requests.')
+    }
+    return page.items
+  })
+}
+
+async function dailySummary(repo, checklist) {
+  const overdue = []
+  const skipped = []
+  let limited = false
+  try {
+    const pulls = await incompletePulls()
+    for (const { number } of pulls) {
+      const link = `[PR #${number}](https://github.com/${process.env.GITHUB_REPOSITORY}/pull/${number})`
+      try {
+        const result = await checkPull(repo, number, checklist, true)
+        if (result?.incomplete) {
+          overdue.push(`- ${link}`, ...result.incomplete.map(problem => `  - ${problem}`))
+        }
+      } catch (error) {
+        if (error instanceof RateLimitError) throw error
+        console.error(JSON.stringify(error.message))
+        skipped.push(link)
+      }
+    }
+  } catch (error) {
+    if (!(error instanceof RateLimitError)) throw error
+    console.error(JSON.stringify(error.message))
+    limited = true
+  }
+
+  const lines = ['## Overdue submission checklists', '']
+  if (overdue.length) {
+    lines.push(...overdue)
+  } else if (!limited && !skipped.length) {
+    lines.push('No overdue submissions.')
+  }
+  if (skipped.length) lines.push('', `Could not verify ${skipped.join(', ')}.`)
+  if (limited) lines.push('', 'The scan stopped at the GitHub API rate limit. Remaining checks will run tomorrow.')
+  const summary = `${lines.join('\n')}\n`
+  if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, summary)
+  else console.log(summary)
 }
 
 async function main() {
@@ -223,19 +320,16 @@ async function main() {
     throw new Error('The PR template must contain five distinct checklist items.')
   }
 
-  const scheduled = !event.pull_request
-  const pulls = scheduled
-    ? (await list(`${repo}/pulls?state=open&base=master&per_page=100`))
-      .filter(pull => hasLabel(pull, incompleteLabel) || hasLabel(pull, reviewLabel))
-    : [event.pull_request]
+  if (process.env.GITHUB_EVENT_NAME === 'schedule') return dailySummary(repo, checklist)
 
-  for (const { number } of pulls) {
-    try {
-      await reportPull(repo, number, checklist, scheduled)
-    } catch (error) {
-      console.log(`::warning::PR #${number} could not be verified. A maintainer can review it.`)
-      console.error(JSON.stringify(error.message))
-    }
+  const number = event.pull_request?.number ?? event.number
+  if (!Number.isInteger(number)) throw new Error('Missing pull request number.')
+  try {
+    const result = await checkPull(repo, number, checklist, false)
+    if (result) reportPull(number, result)
+  } catch (error) {
+    console.log(`::warning::PR #${number} could not be verified. A maintainer can review it.`)
+    console.error(JSON.stringify(error.message))
   }
 }
 

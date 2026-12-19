@@ -23,6 +23,6 @@ Paid products are welcome when they serve a specific JavaScript or TypeScript us
 
 Complete the five boxes and the submission fields in the PR description. If a rule doesn't apply, leave that box unchecked and explain why in the description so a maintainer can consider an exception. Resources without a GitHub repository need an exception.
 
-The workflow rechecks edits to the PR description and flags incomplete submissions. A maintainer can apply `checklist:incomplete` to start the seven-day window or `checklist:exempt` to waive the checks. The workflow reports overdue submissions for a maintainer to close. Ambiguous submissions get a review notice without a closure deadline.
+If your PR is marked `checklist:incomplete`, you have seven days to finish the checklist before a maintainer may close it. Reopening the PR or reapplying the label resets the deadline.
 
 Maintenance PRs only need the change type and a brief explanation. For a URL change, say whether the project moved.
