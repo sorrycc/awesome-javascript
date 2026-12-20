@@ -354,6 +354,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [Phaser](https://github.com/phaserjs/phaser) - A fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering.
 * [PixiJS](https://github.com/pixijs/pixijs) - The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.
 * [PlayCanvas](https://github.com/playcanvas/engine) **💰 Paid** - Open-source web graphics engine built on WebGPU and WebGL2
+* [three-stdlib](https://github.com/pmndrs/three-stdlib) - Stand-alone library of three.js examples for Node and the browser.
 
 ## Data Visualization
 
