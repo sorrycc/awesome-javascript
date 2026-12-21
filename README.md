@@ -582,15 +582,16 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [Bluebird](https://github.com/petkaantonov/bluebird) - A full featured promise library with unmatched performance.
 * [when](https://github.com/cujojs/when) - A solid, fast Promises/A+ and when() implementation, plus other async goodies.
 
-### Security
+## Security
 
-* [DOMPurify](https://github.com/cure53/DOMPurify) - A DOM-only, super-fast, uber-tolerant XSS sanitizer for HTML, MathML and SVG. DOMPurify works with a secure default, but offers a lot of configurability and hooks. Demo:
-* [js-xss](https://github.com/leizongmin/js-xss) - Sanitize untrusted HTML (to prevent XSS) with a configuration specified by a Whitelist
-* [xss-filters](https://github.com/YahooArchive/xss-filters) **📦 Archived** - Secure XSS Filters.
-* [sanitize-html](https://github.com/apostrophecms/sanitize-html) **📦 Archived** - Clean up user-submitted HTML, preserving whitelisted elements and whitelisted attributes on a per-element basis. Built on htmlparser2 for speed and tolerance
-* [pompelmi](https://github.com/pompelmi/pompelmi) - ClamAV antivirus scanning for Node.js — scan file uploads with a single  function call. Zero dependencies. Typed Symbol verdicts. Local or Docker/clamd.
+* [DOMPurify](https://github.com/cure53/DOMPurify) - A DOM-only, super-fast, uber-tolerant XSS sanitizer for HTML, MathML and SVG.
+* [js-xss](https://github.com/leizongmin/js-xss) - Sanitize untrusted HTML (to prevent XSS) with a configuration specified by a Whitelist).
+* [xss-filters](https://github.com/yahoo/xss-filters) - Secure XSS Filters by Yahoo.
+* [sanitize-html](https://github.com/apostrophecms/sanitize-html) - sanitize-html provides a simple HTML sanitizer with a clear API.
+* [pompelmi](https://github.com/pompelmi/pompelmi) - Fast file-upload malware scanning for Node.js.
+* [libnmap](https://github.com/jas-/node-libnmap) - Node.js Module That Builds Nmap From Source and Runs Scans In-Process, No Nmap Binary Needed.
 
-### Log
+## Log
 
 * [log](https://github.com/adamschwartz/log) - Console.log with style.
 * [Conzole](https://github.com/Oaxoa/Conzole) - Oaxoa.github.io
