@@ -643,6 +643,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [SWRV](https://github.com/Kong/swrv) - Stale-while-revalidate data fetching for Vue
 * [Vue Query](https://github.com/DamianOsipiuk/vue-query) - Hooks for fetching, caching and updating asynchronous data in Vue
 * [HyperFetch](https://github.com/BetterTyped/hyper-fetch) - Fetching and realtime data exchange framework.
+* [Graftcode](https://github.com/grft-dev/graftcode) - Cross-language runtime for calling public methods remotely or in-memory across .NET, JVM, Node.js, Python, PHP, and Ruby via generated strongly typed packages.
 
 ### SDK
 
