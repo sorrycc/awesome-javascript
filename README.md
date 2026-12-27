@@ -106,6 +106,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 
 ## Build and Packaging
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood-language code as WebAssembly npm modules with JS/TS bindings, ABI checks, and CI release validation (MIT).
 ### Package Managers
 
 * [npm](https://github.com/npm/cli) - the package manager for JavaScript
