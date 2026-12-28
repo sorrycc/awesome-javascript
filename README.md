@@ -427,6 +427,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [jqvmap](https://github.com/10bestdesign/jqvmap) - jQuery Vector Map Library
 * [OpenLayers](https://github.com/openlayers/openlayers) - A high-performance, feature-packed library for creating interactive maps on the web.
 * [H3js](https://github.com/uber/h3) - Hexagonal hierarchical geospatial indexing system.
+* [TradeCanvas](https://github.com/bonguynvan/tradecanvas) **💰 Paid** - TypeScript library for interactive financial charts with candlesticks, indicators and drawing tools.
 
 ## Documentation
 
