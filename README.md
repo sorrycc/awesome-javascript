@@ -1066,6 +1066,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [jsemu](https://github.com/fcambus/jsemu) - A list of emulators written in the JavaScript programming language.
 * [rrweb](https://github.com/rrweb-io/rrweb) - record and replay the web.
 * [enum-plus](https://github.com/shijistar/enum-plus) - A drop-in replacement for native enum. Like native enum, but much better!
+* [Scribbler](https://github.com/gopi-suvanam/scribbler) - A JavaScript notebook that runs in the browser, with runnable WebGPU and in-browser LLM examples.
 
 ## Learning and References
 
