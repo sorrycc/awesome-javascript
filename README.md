@@ -289,6 +289,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [Remult](https://github.com/remult/remult) - Full-stack CRUD, simplified, with SSOT TypeScript entities.
 * [sprae](https://github.com/dy/sprae) - Reactive HTML attributes. No build step, signals-based, CSP-safe.
 * [pion](https://github.com/pionjs/pion) - React's Hooks API implemented for web components.
+* [Neo.mjs](https://github.com/neomjs/neo) - MIT-licensed JavaScript application engine with worker-owned application state, buffered data grids, and live multi-window dock layouts.
 
 ### Node-Powered CMS Frameworks
 
