@@ -966,6 +966,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [fluidity](https://github.com/mrmrs/fluidity) - The worlds smallest fully-responsive css framework.
 * [DataFormsJS](https://github.com/dataformsjs/dataformsjs) - A minimal JavaScript Framework, standalone React and Web Components, and JSX Compiler for rapid development of high quality websites and single page applications.
 * [EHTML](https://github.com/Guseyn/EHTML) - Extended HTML.
+- [Penglet](https://penglet.jpeng.work) - 129 zero-dependency Shadow DOM Web Components for AI apps, each with live parameter controls, standalone code, and a copyable AI prompt..
 
 ### Boilerplates
 
