@@ -572,6 +572,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [babelfish](https://github.com/nodeca/babelfish) - human friendly i18n for javascript (node.js + browser)
 * [ttag](https://github.com/ttag-org/ttag) - simple approach for javascript localization
 * [attranslate](https://github.com/fkirc/attranslate) - A CLI to assist Coding Agents in doing translations
+* [node-error-i18n](https://github.com/dereqk/node-error-i18n) - Translate Node.js error messages into Spanish, French, Portuguese, Russian and Chinese
 
 ### Control Flow
 
