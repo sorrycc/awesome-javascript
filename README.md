@@ -502,6 +502,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [dayjs](https://github.com/iamkun/dayjs) - 2kB immutable date-time library alternative to Moment.js with the same modern API
 * [luxon](https://github.com/moment/luxon) - A library for working with dates and times in JS
 * [tempo](https://github.com/formkit/tempo) - Parse, format, manipulate, and internationalize dates and times in JavaScript and TypeScript.
+* [Tommyapi/jiazi](https://github.com/Tommyapi/jiazi) - Zero-dependency JavaScript data library for the 60 Chinese sexagenary pillars, with day/year pillar lookup and exact day-pillar calculation.
 
 ### String
 
