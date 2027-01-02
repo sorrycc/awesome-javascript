@@ -120,6 +120,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [yarn](https://github.com/yarnpkg/berry) - Active development trunk for Yarn
 * [pnpm](https://github.com/pnpm/pnpm) - Fast, disk space efficient package manager
 * [bun](https://github.com/oven-sh/bun) - Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
+* [JSON Viewer & Formatter](https://neocortexai.in/json-viewer) - Local Chrome extension for formatting, syntax-highlighting, tree-viewing, and searching JSON payloads.
 
 ### Component Management
 
